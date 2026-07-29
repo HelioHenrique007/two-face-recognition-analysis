@@ -137,7 +137,6 @@ Durante este projeto foram utilizados conceitos como:
 Possíveis extensões deste projeto incluem:
 
 - ampliar o número de participantes;
-- incluir outras universidades;
 - comparar diferentes personagens;
 - desenvolver um dashboard interativo;
 - aplicar técnicas de Machine Learning para classificação.
